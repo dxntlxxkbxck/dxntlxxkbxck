@@ -59,4 +59,4 @@ A focused desktop utility for resizing images through a simple interface. Built 
 
 I am open to backend and full-stack development opportunities, collaborations, and conversations about useful products.
 
-[![Telegram](https://img.shields.io/badge/Telegram-@dlookb-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/dlookb)
+[![Telegram](https://img.shields.io/badge/Telegram-@dlookb-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/dxntlxxkbxck)
